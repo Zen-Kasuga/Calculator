@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<link rel="stylesheet" type="text/css" href="Multo.css">
+
+	<script>
+		let firstNum = "";
+		let secondNum = "";
+		let operator = "";
+
+		function one() {
+			const stack = document.getElementById("input").value;
+			document.getElementById("input").value = (stack + "1");
+		}
+
+		function two() {
+			const stack = document.getElementById("input").value;
+			document.getElementById("input").value = (stack + "2");
+		}
+
+		function three() {
+			const stack = document.getElementById("input").value;
+			document.getElementById("input").value = (stack + "3");
+		}
+
+		function four() {
+			const stack = document.getElementById("input").value;
+			document.getElementById("input").value = (stack + "4");
+		}
+
+		function five() {
+			const stack = document.getElementById("input").value;
+			document.getElementById("input").value = (stack + "5");
+		}
+
+		function six() {
+			const stack = document.getElementById("input").value;
+			document.getElementById("input").value = (stack + "6");
+		}
+
+		function seven() {
+			const stack = document.getElementById("input").value;
+			document.getElementById("input").value = (stack + "7");
+		}
+
+		function eight() {
+			const stack = document.getElementById("input").value;
+			document.getElementById("input").value = (stack + "8");
+		}
+
+		function nine() {
+			const stack = document.getElementById("input").value;
+			document.getElementById("input").value = (stack + "9");
+		}
+
+		function zero() {
+			const stack = document.getElementById("input").value;
+			document.getElementById("input").value = (stack + "0");
+		}
+
+		function add() {
+			firstNum = document.getElementById("input").value;
+			operator = "+";
+			document.getElementById("input").value  = "";
+		}
+
+		function sub() {
+			firstNum = document.getElementById("input").value;
+			operator = "-";
+			document.getElementById("input").value  = "";
+		}
+
+		function multi() {
+			firstNum = document.getElementById("input").value;
+			operator = "x";
+			document.getElementById("input").value  = "";
+		}
+
+		function div() {
+			firstNum = document.getElementById("input").value;
+			operator = "/";
+			document.getElementById("input").value  = "";
+		}
+
+		function res() {
+			document.getElementById("box").style.display = "none";
+
+			const vid = document.getElementById("multo");
+			vid.style.display = "block";
+			vid.currentTime = 5.2;
+			vid.volume = 0.6;
+			vid.play();
+		}
+
+		function del() {
+			firstNum = document.getElementById("input").value = "";
+			secondNum  = document.getElementById("input").value = "";
+		}
+
+	</script>
+</head>
+<body>
+	<div id="box">
+		<div id="content">
+			<div id="inputDesign">
+				<input id="input" type="textbox" disabled><br>
+			</div>
+
+			<div id="btns">
+				<button id="one" class="btns" onclick="one()">1</button>
+				<button id="two" class="btns" onclick="two()">2</button>
+				<button id="three" class="btns" onclick="three()">3</button>
+				<button id="add" class="btns" onclick="add()">+</button><br>
+
+				<button id="four" class="btns" onclick="four()">4</button>
+				<button id="five" class="btns" onclick="five()">5</button>
+				<button id="six" class="btns" onclick="six()">6</button>
+				<button id="sub" class="btns" onclick="sub()">-</button><br>
+
+				<button id="seven" class="btns" onclick="seven()">7</button>
+				<button id="eight" class="btns" onclick="eight()">8</button>
+				<button id="nine" class="btns" onclick="nine()">9</button>
+				<button id="multi" class="btns" onclick="multi()">x</button><br>
+
+				<button id="del" class="btns" onclick="del()">DEL</button>
+				<button id="zero" class="btns" onclick="zero()">0</button>
+				<button id="res" class="btns" onclick="res()">=</button>
+				<button id="div" class="btns" onclick="div()">/</button>
+			</div>
+		</div>
+	</div>
+
+	<video id="multo" width="850" height="750">
+		<source src="Multo - Cup of Joe (Official Lyric Video).mp4" type="video/mp4">
+	</video>
+
+</body>
+</html>
